@@ -1,0 +1,121 @@
+{
+  "name": "vs2022-dark-theme",
+  "displayName": "Visual Studio Mode",
+  "description": "Transforms VS Code into Visual Studio 2022 with authentic UI/UX, colors, icons, and features.",
+  "version": "1.0.4",
+  "icon": "icon.png",
+  "publisher": "VisualStudioMode",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes",
+    "Keymaps"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "visual studio",
+    "vs 2022",
+    "roslyn"
+  ],
+  "main": "src/extension.js",
+  "activationEvents": [],
+  "extensionDependencies": [
+    "ms-dotnettools.csdevkit"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "vs2022.findReferences",
+        "title": "REFERENCES TABLE",
+        "category": "Visual Studio 2022"
+      },
+      {
+        "command": "vs2022.openSettings",
+        "title": "Open Settings",
+        "category": "Visual Studio 2022"
+      }
+    ],
+    "viewsContainers": {
+      "panel": [
+        {
+          "id": "vs2022-panel",
+          "title": "REFERENCES TABLE",
+          "icon": "icons/SearchFolderOpened.svg"
+        }
+      ]
+    },
+    "views": {
+      "vs2022-panel": [
+        {
+          "type": "webview",
+          "id": "vs2022-references-view",
+          "name": "REFERENCES TABLE"
+        }
+      ]
+    },
+    "configuration": {
+      "type": "object",
+      "title": "Visual Studio 2022 Settings",
+      "properties": {
+        "vs2022Theme.enableReferencesTable": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable the REFERENCES TABLE panel when pressing Shift+F12."
+        }
+      }
+    },
+    "configurationDefaults": {
+      "references.preferredLocation": "view",
+      "editor.mouseWheelZoom": true,
+      "editor.suggestFontSize": 13,
+      "editor.suggestLineHeight": 22
+    },
+    "keybindings": [
+      {
+        "command": "-workbench.action.openSettings",
+        "key": "ctrl+,"
+      },
+      {
+        "command": "workbench.action.showAllSymbols",
+        "key": "ctrl+,",
+        "mac": "cmd+,"
+      },
+      {
+        "command": "editor.action.revealDefinition",
+        "key": "f12",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "vs2022.findReferences",
+        "key": "shift+f12",
+        "when": "editorTextFocus && config.vs2022Theme.enableReferencesTable == true"
+      }
+    ],
+    "themes": [
+      {
+        "label": "Visual Studio 2022 Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vs2022-dark-color-theme.json"
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "vs2022-icons",
+        "label": "Visual Studio 2022 Icons",
+        "path": "./themes/vs2022-icon-theme.json"
+      }
+    ],
+    "productIconThemes": [
+      {
+        "id": "vs2022-product-icons",
+        "label": "Visual Studio 2022 Product Icons",
+        "path": "./themes/vs2022-product-icon-theme.json"
+      }
+    ]
+  },
+  "devDependencies": {
+    "webfont": "^11.2.26"
+  }
+}

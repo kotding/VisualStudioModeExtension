@@ -1,0 +1,73 @@
+{
+  "fonts": [
+    {
+      "id": "vs2022-icons",
+      "src": [
+        {
+          "path": "./vs2022-icons.ttf",
+          "format": "truetype"
+        }
+      ],
+      "weight": "normal",
+      "style": "normal"
+    }
+  ],
+  "iconDefinitions": {
+    "symbol-class": {
+      "fontCharacter": "\\ea01",
+      "fontId": "vs2022-icons"
+    },
+    "symbol-constant": {
+      "fontCharacter": "\\ea02",
+      "fontId": "vs2022-icons"
+    },
+    "symbol-enum": {
+      "fontCharacter": "\\ea03",
+      "fontId": "vs2022-icons"
+    },
+    "symbol-enum-member": {
+      "fontCharacter": "\\ea04",
+      "fontId": "vs2022-icons"
+    },
+    "symbol-event": {
+      "fontCharacter": "\\ea05",
+      "fontId": "vs2022-icons"
+    },
+    "symbol-field": {
+      "fontCharacter": "\\ea06",
+      "fontId": "vs2022-icons"
+    },
+    "symbol-interface": {
+      "fontCharacter": "\\ea07",
+      "fontId": "vs2022-icons"
+    },
+    "symbol-keyword": {
+      "fontCharacter": "\\ea08",
+      "fontId": "vs2022-icons"
+    },
+    "symbol-method": {
+      "fontCharacter": "\\ea09",
+      "fontId": "vs2022-icons"
+    },
+    "symbol-namespace": {
+      "fontCharacter": "\\ea0a",
+      "fontId": "vs2022-icons"
+    },
+    "symbol-property": {
+      "fontCharacter": "\\ea0b",
+      "fontId": "vs2022-icons"
+    },
+    "symbol-snippet": {
+      "fontCharacter": "\\ea0c",
+      "fontId": "vs2022-icons"
+    },
+    "symbol-struct": {
+      "fontCharacter": "\\ea0d",
+      "fontId": "vs2022-icons"
+    },
+    "symbol-variable": {
+      "fontCharacter": "\\ea0e",
+      "fontId": "vs2022-icons"
+    }
+  }
+}
